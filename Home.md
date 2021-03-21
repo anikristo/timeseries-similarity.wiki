@@ -1,6 +1,6 @@
 Welcome to the timeseries-similarity wiki!
 
 # Usable datasets
-|Dataset name| shape        |
-|------------|--------------|
-|Libras      | (185, 45, 2) |
+|Dataset name| shape          |
+|------------|----------------|
+| ACSF1      | (100, 1460, 1) |
