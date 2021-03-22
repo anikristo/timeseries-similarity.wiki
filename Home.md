@@ -18,3 +18,7 @@ Welcome to the timeseries-similarity wiki!
 1. Figure out which datasets to use
 2. Gather stats from evaluate.py (after saving model from the Jupyter notebook)
 3. Edit the architecture (3 conv layers) -> re-measure all the stats to see if we are doing better. 
+4. Implement loss (SBD)
+5. Augment data that is less than 1000 by choosing randomly what to repeat and adding noise (avg, quartiles) (don't do y_train or y_test bc no labels)
+6. Instead of using MSE(input, output) for the reconstruction loss, you can just use mean SBD(input, output) as reconstr loss
+ 
