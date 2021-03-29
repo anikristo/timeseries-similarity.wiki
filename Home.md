@@ -1,13 +1,6 @@
 Welcome to the timeseries-similarity wiki!
 
-# Usable datasets
-|Dataset name| shape          |
-|------------|----------------|
-| ACSF1      | 100, 1460, 1   |
-| Plane      | 105,  144, 1   | 
-|....
-
-# Stats
+# Baseline stats
 | Dataset                     | Shape           | Mean L2 reconstr | Mean cluster size | reconstr | MSE      | MAE     | Common NN | Rand index |
 |-----------------------------|-----------------|--------|---------|-------|---------|------------|-------|-------|
 | Plane                       | 105,  144, 1    | 0.6549 | 0.5333  | 0.231 | 15.283  | 301.483    | 9.238 | 0.968 |
