@@ -19,9 +19,3 @@ Welcome to the timeseries-similarity wiki!
 | FaceAll                     | (560, 131, 1)   | 2.0464 | 0.0686  | 0.469 | 18.234  | 362.532    | 5.554 | 0.325 |
 
 
-# Tasks
-3. Edit the architecture (3 conv layers) -> re-measure all the stats to see if we are doing better. 
-4. Implement loss (SBD)
-5. Augment data that is less than 1000 by choosing randomly what to repeat and adding noise (avg, quartiles) (don't do y_train or y_test bc no labels)
-6. Instead of using MSE(input, output) for the reconstruction loss, you can just use mean SBD(input, output) as reconstr loss
- 
